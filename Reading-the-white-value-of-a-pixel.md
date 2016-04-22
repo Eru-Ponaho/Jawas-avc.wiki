@@ -13,3 +13,15 @@ if(whiteValue > 100){
 } else {
     *move the robot in the other direction to centre the line*
 }
+
+
+take_picture();      // take camera shot
+       int white = get_pixel(100,56,3);
+       printf("%d\n",white);
+       // draw some line
+       set_pixel(100, 55 ,255,0,0);
+       set_pixel(101, 55 ,255,0,0);
+       set_pixel(102, 55 ,255,0,0);
+       set_pixel(103, 55 ,255,0,0);
+       // display picture
+       update_screen();
