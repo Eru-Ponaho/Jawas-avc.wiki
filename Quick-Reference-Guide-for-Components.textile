@@ -1,0 +1,45 @@
+Motor 1
+Moves the wheel in the specified direction, note whether it is laid out frontwards or backwards
+
+What its called in the code, what pin(s) is it connected to
+“motor”, “set_motor, direction, speed”
+
+**Other information, such as wheel size to get an idea of how far it will travel with each rotation**
+
+Motor 2
+Moves the wheel in the specified direction, note whether it is laid out frontwards or backwards
+
+What its called in the code, what pin(s) is it connected to
+“motor”, “set_motor, direction, speed”
+
+**Other information, such as wheel size to get an idea of how far it will travel with each rotation**
+
+Camera
+Can be used to read a photographic snapshot of what it in front of it. Code can then be used to determine whether it is following a line
+
+**what its called in the code,what pin(s) or how is it connected?**
+
+Short Range IR Sensor (Digital)
+What it does/ how it can be used
+
+**what its called in the code, what pin(s) or how is it connected?**
+
+Medium Range IR Sensor (Analog)
+What it does/ how it can be used
+
+**what its called in the code, what pin(s) or how is it connected?**
+
+Analog to Digital Converter
+What it does/ how it can be used
+
+**what its called in the code, what pin(s) or how is it connected?**
+
+Lever Action Whisker Push Buttons
+What it does/ how it can be used
+
+**what its called in the code, what pin(s) or how is it connected?**
+
+180 degree Servos
+What it does/ how it can be used
+
+**what its called in the code, what pin(s) or how is it connected?**
