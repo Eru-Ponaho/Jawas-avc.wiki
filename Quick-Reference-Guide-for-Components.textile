@@ -1,45 +1,76 @@
 **Motor 1**
-Moves the wheel in the specified direction, note whether it is laid out frontwards or backwards
+Description: Moves the wheel in the specified direction, mounted normally
 
-What its called in the code, what pin(s) is it connected to
-“motor”, “set_motor, direction, speed”
+Pin:
 
-Other information, such as wheel size to get an idea of how far it will travel with each rotation
+Referred to in code: extern "C" int set_motor(int motor , int speed );
+
+Other information: Medium sized wheels, circumference of _?
 
 **Motor 2**
-Moves the wheel in the specified direction, note whether it is laid out frontwards or backwards
+Description: Moves the wheel in the specified direction, mounted backwards
 
-What its called in the code, what pin(s) is it connected to
-“motor”, “set_motor, direction, speed”
+Pin:
 
-Other information, such as wheel size to get an idea of how far it will travel with each rotation
+Referred to in code: extern "C" int set_motor(int motor , int speed );
+
+Other information: Medium sized wheels, circumference of _?
 
 **Camera**
-Can be used to read a photographic snapshot of what it in front of it. Code can then be used to determine whether it is following a line
+Description: Can be used to read a photographic snapshot of what it in front of it. Code can then be used to determine whether it is following a line
 
-what its called in the code,what pin(s) or how is it connected?
+Pin:
+
+Referred to in code:
+extern "C" int take_picture();
+extern "C" char get_pixel(int row, int col, int color);
+extern "C" void set_pixel(int col, int row, char red,char green,char blue);
+extern "C" int display_picture(int delay_sec,int delay_usec);
+extern "C" int save_picture(char filename[5]);
+
+Other Information: Number of pixels _?
 
 **Short Range IR Sensor (Digital)**
-What it does/ how it can be used
+Description:
 
-what its called in the code, what pin(s) or how is it connected?
+Pin:
+
+Referred to in code:
+
+Other Information:
 
 **Medium Range IR Sensor (Analog)**
-What it does/ how it can be used
+Description:
 
-what its called in the code, what pin(s) or how is it connected?
+Pin:
+
+Referred to in code:
+
+Other Information:
 
 **Analog to Digital Converter**
-What it does/ how it can be used
+Description:
 
-what its called in the code, what pin(s) or how is it connected?
+Pin:
+
+Referred to in code:
+
+Other Information:
 
 **Lever Action Whisker Push Buttons**
-What it does/ how it can be used
+Description:
 
-what its called in the code, what pin(s) or how is it connected?
+Pin:
+
+Referred to in code:
+
+Other Information:
 
 **180 degree Servos**
-What it does/ how it can be used
+Description:
 
-what its called in the code, what pin(s) or how is it connected?
+Pin:
+
+Referred to in code:
+
+Other Information:
