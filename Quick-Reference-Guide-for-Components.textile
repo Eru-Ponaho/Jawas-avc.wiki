@@ -7,6 +7,8 @@ Referred to in code: extern "C" int set_motor(int motor , int speed );
 
 Other information: Medium sized wheels, circumference of _?
 
+
+
 **Motor 2**
 Description: Moves the wheel in the specified direction, mounted backwards
 
@@ -15,6 +17,8 @@ Pin:
 Referred to in code: extern "C" int set_motor(int motor , int speed );
 
 Other information: Medium sized wheels, circumference of _?
+
+
 
 **Camera**
 Description: Can be used to read a photographic snapshot of what it in front of it. Code can then be used to determine whether it is following a line
@@ -30,6 +34,8 @@ extern "C" int save_picture(char filename[5]);
 
 Other Information: Number of pixels _?
 
+
+
 **Short Range IR Sensor (Digital)**
 Description:
 
@@ -38,6 +44,8 @@ Pin:
 Referred to in code:
 
 Other Information:
+
+
 
 **Medium Range IR Sensor (Analog)**
 Description:
@@ -48,6 +56,8 @@ Referred to in code:
 
 Other Information:
 
+
+
 **Analog to Digital Converter**
 Description:
 
@@ -57,6 +67,8 @@ Referred to in code:
 
 Other Information:
 
+
+
 **Lever Action Whisker Push Buttons**
 Description:
 
@@ -65,6 +77,8 @@ Pin:
 Referred to in code:
 
 Other Information:
+
+
 
 **180 degree Servos**
 Description:
