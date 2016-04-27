@@ -5,6 +5,14 @@ We will need to somehow transmit code to the motor that controls the gate, SSH'i
 
 Looking at the gate it seems to be a simple motor. So the issue here is how we control it
 
+The skeleton code provided by Arthur may be of use here
+
+`extern "C" int connect_to_server( char server_addr[15],int port);`
+
+`extern "C" int send_to_server(char message[24]);`
+
+`extern "C" int receive_from_server(char message[24]);`
+
 **Point 2: Navigating Crossroads**
 This seems more simple then it really is. Because once you hit a crossroad, if you do not navigate it correctly the first time then you will end up hitting the same crossroad and repeating. We can try to either set the code so the AVC chooses to go straight through
 
