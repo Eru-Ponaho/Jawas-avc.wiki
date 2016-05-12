@@ -1,7 +1,7 @@
 **Summary of code**
 =================
 
- Network
+Network
 ---------
 Lines 42-51 
 * 44| connects to server (String ip, int port)
@@ -10,7 +10,7 @@ Lines 42-51
 * 50| uses the receive_from_server() method to store what was received into the array[message]
 * 51| uses send_to_server() to send password to the server which opens the gate
 
- PID
+PID
 -----
 Lines 53-64
 * 53 sets the base speed of the robot.
@@ -29,5 +29,6 @@ Lines 53-64
 * 87 for loops that goes through for each pixel in the image width(320)
 * 88 Increases sum by (i-160) ONLY if the pixel is seen as "white", because when the pixel isn't white, the white[i] value is 0, so 0 is added to the sum. (i-160) is (how far the pixel is away from the left - half the image width)
     
-
+Other code
+-----
 * 55-58 initialise hardware things 
